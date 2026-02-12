@@ -5,7 +5,7 @@
 #define TITLE "Sableboite"
 
 
-int main(void)
+int main(void) 
 {
     InitWindow(WIDTH, HEIGHT, TITLE);
 

@@ -1,10 +1,9 @@
-CFLAGS	=-Wall -Werror -g
-LDFLAGS	=-lopengl32 -lgdi32 -lwinmm
-EXE		=Sableboite.exe
-OUT		=build/bin/$(EXE)
-SRC		=src/main.c
-RAYLIB	=-I"C:\raylib\include" "C:\raylib\lib\libraylib.a"
-
+# CFLAGS	=-Wall -Werror -g
+# LDFLAGS	=-lopengl32 -lgdi32 -lwinmm
+# EXE		=Sableboite.exe
+# OUT		=build/bin/$(EXE)
+# SRC		=src/main.c
+# RAYLIB	=-I"C:\raylib\include" "C:\raylib\lib\libraylib.a"
 
 windows:
 
