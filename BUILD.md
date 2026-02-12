@@ -1,0 +1,1 @@
+clang -Wall -Werror -g -o main.exe main.c
